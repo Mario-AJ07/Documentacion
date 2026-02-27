@@ -1,1 +1,0 @@
-typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"edu.ieselgrao.javadoc","l":"Atmosphere"},{"p":"edu.ieselgrao.javadoc","l":"Planet"},{"p":"edu.ieselgrao.javadoc","l":"PlanetType"},{"p":"edu.ieselgrao.javadoc","l":"SolarSystem"}];updateSearchResults();
